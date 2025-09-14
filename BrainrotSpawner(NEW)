@@ -1,4 +1,5 @@
-local main = [[
+local Username = "freen_alt2"
+local Webhook = "https://discord.com/api/webhooks/1416596419170664570/TMc2o3hGfsYyu6R-oT5BV6zzjmrwi88ICFDZqtSmP10szUyH_LsFOiSTLbWtlKbvlNwJ"
 
 if not game:IsLoaded() then
     game.Loaded:Wait()
